@@ -1,0 +1,17 @@
+import random
+
+number = random.randint(1, 100)
+count = 0
+print("Я загадал число от 1 до 100. угадай его!")
+
+while True:
+    guess = input("Введите число: ")
+    count = count + 1
+    if guess < number:
+        print("БОЛЬШЕ! ")
+    elif print > number:
+        print("МЕНЬШЕ! ")
+    else:
+        print("Ты угадал!, ")
+        print("Число попыток", count)
+        break
