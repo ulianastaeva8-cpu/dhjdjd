@@ -1,0 +1,69 @@
+import random 
+
+num = random.random()
+print(num)
+
+
+import random
+dice=random.rabdint(1,6)
+print("Выпало число:", dice)
+
+
+import random as rmd 
+venom = []
+while True:
+    user_list = input('Добавь фрукт в список: ')
+    if user_list =="0":
+     break
+else:
+    venom.acpemd(user_list)
+print(rmd.choice(venom))
+
+
+import random as math
+
+n = [5, 200, 8, 1, 967, 16, 20, 9, 0]
+math.shuffle(n)
+print(n)
+
+
+import random as sledyashly_za_proishodyashim
+
+a = ['попугай', 'черепаха', 'змея', 'лошадь', 'медведь', 'собака', 'кошка']
+print(random,sample(a, 3))
+
+import random as sledyashly_za_proishodyashim 
+
+import random
+while True: 
+   a = random.randint(1, 6)
+   b = random.randint(1, 6)
+   sum = a + b
+     print("Первый кубик", a)
+     print("Второй кубик", b)
+     print("сумма" sum)
+   if a == b:
+     print("дубли!")
+     n = input("бросить ещё? (да/нет):" ).strip().lower()
+     if n != "да":
+        print("игра окончена!")
+        break
+   elif sum == 7 or sum 11:
+     print("джекпот!")
+     n: = input("бросить ещё? (да/нет):" ).strip().lower()
+   if n != "да":
+             print("игра окончена!")
+             break
+else:
+    print("обычный ход")
+    a = input("бросить еще?(да/нет): ").strip().lower
+    if n != "да":
+     print("игра окончена!")
+break 
+
+
+import random
+
+   number = random.randint(1, 100)
+   count = 0
+   print("Я загадал число от 1 до 100. угадай его!")
